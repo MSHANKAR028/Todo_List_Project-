@@ -1,0 +1,117 @@
+/* TodoList.css (LIGHT THEME) */
+
+.todolist-container {
+    width: 90%;
+    max-width: 450px;
+    margin: 0 auto;
+    padding: 20px 0;
+    text-align: left; 
+}
+
+.todo-welcome-message {
+    text-align: center;
+    font-size: 1.8em;
+    margin-bottom: 25px;
+    color: #333333; /* Dark text */
+}
+
+/* --- Add Task Bar (Input and Button) --- */
+
+.add-task-bar {
+    display: flex;
+    margin-bottom: 30px;
+    border-radius: 20px;
+    overflow: hidden; 
+    background-color: #FFFFFF; /* White input background */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border: 1px solid #E6E6FA;
+}
+
+.add-task-bar input {
+    flex-grow: 1; 
+    padding: 10px 15px;
+    border: none;
+    font-size: 1em;
+    color: #333; /* Dark text */
+    outline: none;
+}
+
+.add-task-bar button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #007BFF; /* Bright Blue Accent */
+    color: #FFFFFF; /* White Text */
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.1s;
+}
+
+/* --- Task List Styling --- */
+
+.task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    background-color: #FFFFFF; /* White card background */
+    padding: 10px 15px;
+    border-radius: 10px;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+    border-left: 5px solid #E6E6FA; /* A subtle border to match background */
+}
+
+.task-text {
+    flex-grow: 1;
+    margin: 0;
+    font-size: 1.1em;
+    color: #333333; /* Dark text */
+    padding-left: 10px;
+}
+
+/* The red circle/dot */
+.task-dot {
+    width: 15px;
+    height: 15px;
+    background-color: #666666; /* Medium Gray for unchecked */
+    border-radius: 50%;
+    border: 2px solid #999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: transparent; /* Checkmark is initially hidden */
+    font-size: 0.8em;
+    font-weight: bold;
+    cursor: pointer;
+    flex-shrink: 0; 
+    transition: all 0.2s;
+}
+
+/* Completed Task Styles */
+.task-item.completed .task-text {
+    text-decoration: line-through;
+    color: #666666; /* Faded dark text */
+}
+.task-item.completed .task-dot {
+    background-color: #007BFF; /* Blue accent when completed */
+    border-color: #007BFF;
+    color: white; /* Show white checkmark */
+}
+
+/* Delete Button */
+.delete-task-btn {
+    background: none;
+    border: none;
+    color: #999999; /* Faded dark button */
+    font-size: 1.2em;
+    cursor: pointer;
+    margin-left: 10px;
+    padding: 0 5px;
+    line-height: 1;
+}
+.delete-task-btn:hover {
+    color: #FF0000;
+}
